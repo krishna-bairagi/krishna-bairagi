@@ -35,6 +35,9 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 
 ### Featured Open Repositories
 
+- **[langgraph-multi-agent-rag](https://github.com/krishna-bairagi/langgraph-multi-agent-rag)** — Production-oriented stateful multi-agent RAG pipeline built with LangGraph `StateGraph`, hybrid lexical+dense retrieval, multi-layer safety guardrails, running conversation summarization, and FastAPI endpoints.
+- **[livekit-voice-agent-starter](https://github.com/krishna-bairagi/livekit-voice-agent-starter)** — Real-time Voice AI starter (`ASR → LLM → TTS`) built around LiveKit, ElevenLabs, structured multi-turn dialogue state machines (screening & support workflows), barge-in handling, and turn-level latency telemetry.
+- **[qdrant-hybrid-search-toolkit](https://github.com/krishna-bairagi/qdrant-hybrid-search-toolkit)** — Qdrant hybrid search & retrieval evaluation toolkit combining dense embeddings + stateful BM25 sparse vectors, RRF/DBSF fusion, progressive fallback, and `Recall@k` / `Precision@k` / `MRR@k` / `NDCG@k` benchmarking.
 - **[Medical-Appointment-Scheduling-Agent](https://github.com/krishna-bairagi/Medical-Appointment-Scheduling-Agent)** — Conversational medical scheduling agent with FastAPI backend, React UI, Calendly-style slot recommendation, Gemini rewrite, and TF-IDF RAG clinic FAQ retrieval.
 - **[model-compression](https://github.com/krishna-bairagi/model-compression)** — End-to-end BERT → DistilBERT knowledge distillation pipeline for phishing site classification (teacher fine-tuning + compressed student distillation in PyTorch & Hugging Face).
 - **[Agents](https://github.com/krishna-bairagi/Agents)** — Multimodal visual product quality inspection agent built with CrewAI and local Ollama vision models (`gemma3n`).
