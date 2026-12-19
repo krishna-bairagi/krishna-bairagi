@@ -63,6 +63,8 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 
 ### Open-Source Contributions
 
+- **[vibrantlabsai/ragas#3289](https://github.com/vibrantlabsai/ragas/pull/3289)** — Support synchronous `embed_text` in `SimpleInMemoryExampleStore._get_embedding()`, fixing `AttributeError` crashes in `DynamicFewShotPrompt` and `SimpleLLMMetric.align()` with modern `BaseRagasEmbedding` and `EmbeddingWrapper`.
+- **[confident-ai/deepeval#4201](https://github.com/confident-ai/deepeval/pull/4201)** — Traverse `VerdictNode.child` / `ConversationalVerdictNode.child` in `is_valid_dag()` and `extract_required_params()`, fixing missed downstream `evaluation_params` validation and undetected post-judgement DAG cycles.
 - **[567-labs/instructor#3260](https://github.com/567-labs/instructor/pull/3260)** — Remove redundant post-stream `model_validate` in `PartialBase.model_from_chunks[_async]`, eliminating duplicate validator calls, unfiltered-kwargs `TypeError` crashes, and spurious whitespace-only `ValidationError`s.
 - **[stanfordnlp/dspy#11146](https://github.com/stanfordnlp/dspy/pull/11146)** — Fix `COPRO._check_candidates_equal` to compare Pydantic v2 `FieldInfo.json_schema_extra` metadata instead of object identity so `COPRO._drop_duplicates` deduplicates equal candidate programs.
 - **[huggingface/sentence-transformers#4644](https://github.com/huggingface/sentence-transformers/pull/4644)** — Track per-component step counts in `BaseTrainer` loss component logging, fixing `NaN` logs on scalar-loss windows and skewed averages in multi-task dict-loss training (`GlobalOrthogonalRegularizationLoss`, `SpladeLoss`).
