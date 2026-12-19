@@ -23,11 +23,11 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 ### Open-Source Portfolio
 
 #### Full-Stack AI Applications
-| Repository | Description | Stack |
-|---|---|---|
-| **[ai-interview-studio-app](https://github.com/krishna-bairagi/ai-interview-studio-app)** | Full-stack autonomous AI technical & behavioral interview studio with WebSocket streaming, voice mode, live rubric scorecard, and transcript export | FastAPI, WebSockets, React, TypeScript, Docker |
-| **[ecommerce-multiagent-copilot-app](https://github.com/krishna-bairagi/ecommerce-multiagent-copilot-app)** | Full-stack multi-agent home-decor e-commerce copilot with hybrid catalog search, side-by-side comparison, room advisor, and live agent trace + guardrail UI | FastAPI, React, TypeScript, Multi-Agent, RAG, Docker |
-| **[Medical-Appointment-Scheduling-Agent](https://github.com/krishna-bairagi/Medical-Appointment-Scheduling-Agent)** | Conversational medical appointment scheduler with Calendly-style slot recommendation, Gemini rewrite, and TF-IDF RAG clinic FAQ retrieval | FastAPI, React, Gemini, scikit-learn |
+| Repository | Description | Live Demo | Stack |
+|---|---|---|---|
+| **[ai-interview-studio-app](https://github.com/krishna-bairagi/ai-interview-studio-app)** | Full-stack autonomous AI technical & behavioral interview studio with WebSocket streaming, voice mode, live rubric scorecard, and transcript export | **[Live App](https://ai-interview-studio-app.vercel.app)** | FastAPI, WebSockets, React, TypeScript, Vercel |
+| **[ecommerce-multiagent-copilot-app](https://github.com/krishna-bairagi/ecommerce-multiagent-copilot-app)** | Full-stack multi-agent home-decor e-commerce copilot with hybrid catalog search, side-by-side comparison, room advisor, and live agent trace + guardrail UI | **[Live App](https://ecommerce-multiagent-copilot-app.vercel.app)** | FastAPI, React, TypeScript, Multi-Agent, RAG, Vercel |
+| **[Medical-Appointment-Scheduling-Agent](https://github.com/krishna-bairagi/Medical-Appointment-Scheduling-Agent)** | Conversational medical appointment scheduler with Calendly-style slot recommendation, Gemini rewrite, and TF-IDF RAG clinic FAQ retrieval | — | FastAPI, React, Gemini, scikit-learn |
 
 #### LLM Training, Post-Training & Model Optimization
 | Repository | Description | Stack |
