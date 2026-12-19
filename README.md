@@ -69,6 +69,7 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 
 ### Open-Source Contributions
 
+- **[allenai/open-instruct#2397](https://github.com/allenai/open-instruct/pull/2397)** — Fix `math_utils` RLVR grading edge cases: catch `ValueError` for non-integer fractions in `fix_a_slash_b` (restoring `hendrycks_is_equiv` normalization on symbolic fractions), guard trailing bare `\frac`/`\sqrt` `IndexError`, and support `\fbox{...}` in `remove_boxed`.
 - **[sgl-project/sglang#59740](https://github.com/sgl-project/sglang/pull/59740)** — Fix `Xing4_0Detector` JSON argument extraction to return `{}` when `"arguments"`/`"parameters"` are omitted in pure JSON envelopes (instead of leaking `{"name": ...}`) and deserialize JSON-stringified `"arguments"`/`"parameters"` values.
 - **[feast-dev/feast#7404](https://github.com/feast-dev/feast/pull/7404)** — Return CLIP `config.projection_dim` (falling back to `vision_config.hidden_size`) in `MultiModalEmbedder.get_embedding_dim("image")` so auto-generated `FeatureView` schemas match `get_image_features()` output, and return an empty 2-D `float32` array in `_embed_image([])` instead of raising `ValueError`.
 - **[milvus-io/pymilvus#4014](https://github.com/milvus-io/pymilvus/pull/4014)** — Preserve `None` for nullable `FLOAT16_VECTOR` and `BFLOAT16_VECTOR` fields in `Buffer._persist_parquet`, preventing `TypeError` crashes in `np.frombuffer(None, ...)` during Parquet bulk export.
