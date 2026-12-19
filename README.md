@@ -69,6 +69,7 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 
 ### Open-Source Contributions
 
+- **[milvus-io/pymilvus#4014](https://github.com/milvus-io/pymilvus/pull/4014)** — Preserve `None` for nullable `FLOAT16_VECTOR` and `BFLOAT16_VECTOR` fields in `Buffer._persist_parquet`, preventing `TypeError` crashes in `np.frombuffer(None, ...)` during Parquet bulk export.
 - **[unslothai/unsloth#24589](https://github.com/unslothai/unsloth/pull/24589)** — Guard cross-document boundary label masking (`start > 0 and n > 0`) in `pack_multimodal_documents`, fixing out-of-bounds `IndexError` on trailing zero-length documents and preventing leading zero-length documents from masking `labels[0, 0]`.
 - **[hiyouga/LlamaFactory#11150](https://github.com/hiyouga/LlamaFactory/pull/11150)** — Filter invalid KTO examples before computing the +1-shifted KL completion pairs in `FeedbackDatasetProcessor.preprocess_dataset`, fixing `IndexError` crashes on empty batches and dropped-neighbor examples as well as orphan `kto_tags` keys on all-invalid batches.
 - **[OpenRLHF/OpenRLHF#1520](https://github.com/OpenRLHF/OpenRLHF/pull/1520)** — Slice by `tensor.shape[-1] // ring_attn_size` instead of `tensor.numel() // ring_attn_size` and validate matching sequence length in `get_tensor_in_current_ring_attn_rank`, fixing unsharded rank-0 outputs and empty higher-rank slices for batched `(batch, seqlen)` tensors.
