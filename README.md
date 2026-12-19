@@ -69,6 +69,7 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 
 ### Open-Source Contributions
 
+- **[huggingface/pytorch-image-models#2962](https://github.com/huggingface/pytorch-image-models/pull/2962)** — Propagate submodule `no_weight_decay()` entries for 3-D XCA `temperature` parameters in `Xcit` and `EdgeNeXt`, fixing unintended AdamW weight decay across all 28 XCiT and 5 EdgeNeXt models.
 - **[shap/shap#5429](https://github.com/shap/shap/pull/5429)** — Handle single-feature `(n, 1)` covariance matrices (`np.atleast_2d`) and 1-D / `pd.Series` inputs in correlation-dependent `LinearExplainer`, fixing `ValueError` and `IndexError` crashes.
 - **[Nixtla/statsforecast#1388](https://github.com/Nixtla/statsforecast/pull/1388)** — Fix `tbats_selection` validation guard (`use_trend is False`) so `AutoTBATS(use_damped_trend=True)` with default `use_trend=None` selects damped-trend models instead of raising `ValueError`.
 - **[Nixtla/mlforecast#889](https://github.com/Nixtla/mlforecast/pull/889)** — Implement `AutoDifferences.stack()` and fix `AutoDifferences.take()` step alignment so `inverse_transform_fitted` preserves exact fitted values across distributed partitions and subset slicing.
