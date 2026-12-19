@@ -60,6 +60,8 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 
 ### Open-Source Contributions
 
+- **[huggingface/sentence-transformers#4644](https://github.com/huggingface/sentence-transformers/pull/4644)** — Track per-component step counts in `BaseTrainer` loss component logging, fixing `NaN` logs on scalar-loss windows and skewed averages in multi-task dict-loss training (`GlobalOrthogonalRegularizationLoss`, `SpladeLoss`).
+- **[pipecat-ai/pipecat#7534](https://github.com/pipecat-ai/pipecat/pull/7534)** — Fix `RealtimeContextSync` tracking of messages without provider items across `_handle_messages_append` and context-only `_edit_conversation` reorders.
 - **[livekit/agents#9326](https://github.com/livekit/agents/pull/9326)** — Keep `FunctionCall` / `FunctionCallOutput` pairs intact across summarization boundaries and exclude prior summary messages from `keep_last_turns` in `ChatContext._summarize()`.
 - **[qdrant/fastembed#1022](https://github.com/qdrant/fastembed/pull/1022)** — Fix `CoreMLRunner` zero-width token sequence routing and `ZeroDivisionError` in CPU fallback.
 - **[qdrant/qdrant-client#1812](https://github.com/qdrant/qdrant-client/pull/1812)** — Reject invalid or non-finite MMR `diversity` and naive relevance-feedback parameters in local mode query validation (`QdrantLocal`, `AsyncQdrantLocal`, `LocalCollection`), matching Qdrant server schema checks.
