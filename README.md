@@ -69,6 +69,7 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 
 ### Open-Source Contributions
 
+- **[dmlc/xgboost#13007](https://github.com/dmlc/xgboost/pull/13007)** — Support `os.PathLike` (`pathlib.Path`) and `bytearray` (`booster.save_raw()`) `xgb_model` inputs in `get_model_categories` (and align `ModelIn` annotations in `xgboost.sklearn`), fixing `AttributeError` crashes during DataFrame and categorical-recoding training continuation.
 - **[Lightning-AI/pytorch-lightning#22380](https://github.com/Lightning-AI/pytorch-lightning/pull/22380)** — Fix `LearningRateMonitor.on_train_start` `log_momentum=True` warning check to inspect each monitored optimizer (both scheduled and unwrapped unscheduled optimizers) individually for `"momentum"`/`"betas"`, eliminating false-positive warnings on mixed `SGD`+`Adam` setups and catching unscheduled non-momentum optimizers.
 - **[allenai/open-instruct#2397](https://github.com/allenai/open-instruct/pull/2397)** — Fix `math_utils` RLVR grading edge cases: catch `ValueError` for non-integer fractions in `fix_a_slash_b` (restoring `hendrycks_is_equiv` normalization on symbolic fractions), guard trailing bare `\frac`/`\sqrt` `IndexError`, and support `\fbox{...}` in `remove_boxed`.
 - **[sgl-project/sglang#59740](https://github.com/sgl-project/sglang/pull/59740)** — Fix `Xing4_0Detector` JSON argument extraction to return `{}` when `"arguments"`/`"parameters"` are omitted in pure JSON envelopes (instead of leaking `{"name": ...}`) and deserialize JSON-stringified `"arguments"`/`"parameters"` values.
