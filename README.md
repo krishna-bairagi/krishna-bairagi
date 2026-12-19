@@ -69,6 +69,7 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 
 ### Open-Source Contributions
 
+- **[lightly-ai/lightly#2133](https://github.com/lightly-ai/lightly/pull/2133)** — Forward `vf_prob` and color-jitter arguments to `VICRegLTransform` local views (stopping unintended 50% vertical flipping when `vf_prob=0.0`) and compute exact in-bounds grid cell centers in `RandomResizedCropAndFlip.location_to_NxN_grid`.
 - **[skops-dev/skops#578](https://github.com/skops-dev/skops/pull/578)** — Preserve 0-D (`shape == ()`) NumPy object arrays on dump/load and reject mismatched 0-D shapes in `_get_object_array_cells`, fixing `AttributeError`, `KeyError`, and tuple-to-list corruption.
 - **[huggingface/pytorch-image-models#2962](https://github.com/huggingface/pytorch-image-models/pull/2962)** — Propagate submodule `no_weight_decay()` entries for 3-D XCA `temperature` parameters in `Xcit` and `EdgeNeXt`, fixing unintended AdamW weight decay across all 28 XCiT and 5 EdgeNeXt models.
 - **[shap/shap#5429](https://github.com/shap/shap/pull/5429)** — Handle single-feature `(n, 1)` covariance matrices (`np.atleast_2d`) and 1-D / `pd.Series` inputs in correlation-dependent `LinearExplainer`, fixing `ValueError` and `IndexError` crashes.
