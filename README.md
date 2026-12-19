@@ -69,6 +69,7 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 
 ### Open-Source Contributions
 
+- **[dask/dask#12905](https://github.com/dask/dask/pull/12905)** — Fix `dask.array.fft.fft_wrap` to select the last `len(s)` axes (`range(-len(s), 0)`) when `axes=None` and `s` is shorter than `a.ndim` (matching `numpy.fft.*n` / `scipy.fft.*n`), and normalize axes via `validate_axis` so duplicate negative axes like `(0, -2)` are caught.
 - **[Neywa-Labs/mlx-vlm#3028](https://github.com/Neywa-Labs/mlx-vlm/pull/3028)** — Fix `ctc_loss` in `mlx_vlm.trainer.losses.ctc` to mask initial `alpha` when `input_lengths <= 0` (preventing zero-frame samples from leaking loss/gradients on padded frame 0), handle empty `batch`/`time` dimensions without crashing in `log_softmax`, and clamp `num_frames` to `[0, time]`.
 - **[autogluon/autogluon#6143](https://github.com/autogluon/autogluon/pull/6143)** — Escape custom `symbols` with `re.escape(symbol)` in `TextSpecialFeatureGenerator._generate_text_special` (matching `_filter_symbols`'s literal `regex=False` matching), fixing `re.error` crashes on digits/quantifiers (`"1"`, `"++"`) and miscounts on regex classes (`"w"`, `"..."`).
 - **[dmlc/xgboost#13007](https://github.com/dmlc/xgboost/pull/13007)** — Support `os.PathLike` (`pathlib.Path`) and `bytearray` (`booster.save_raw()`) `xgb_model` inputs in `get_model_categories` (and align `ModelIn` annotations in `xgboost.sklearn`), fixing `AttributeError` crashes during DataFrame and categorical-recoding training continuation.
