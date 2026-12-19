@@ -69,6 +69,7 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 
 ### Open-Source Contributions
 
+- **[ml-explore/mlx-lm#2210](https://github.com/ml-explore/mlx-lm/pull/2210)** — Fix `remove_lora_layers` to restore `DoRALinear`, `LoRASwitchLinear`, `LoRAEmbedding`, `DoRAEmbedding`, and custom `to_lora` fuseable adapters (e.g., `FusedLoRALinear`) instead of only removing `LoRALinear`.
 - **[Nixtla/hierarchicalforecast#529](https://github.com/Nixtla/hierarchicalforecast/pull/529)** — Support sparse `S` with `scipy.sparse.linalg.LinearOperator` projection matrices (fixing `MinTraceSparse` + `intervals_method="bootstrap"` `TypeError` crashes) and fix off-by-one residual block window bounds in `Bootstrap.get_samples`.
 - **[Nixtla/neuralforecast#1852](https://github.com/Nixtla/neuralforecast/pull/1852)** — Compute independent `1 - q` error quantiles for `q < 0.5` in `add_conformal_error_intervals`, fixing wrong and inverted lower conformal bounds on single-sided, asymmetric, and unsorted `quantiles`.
 - **[scikit-learn-contrib/imbalanced-learn#1263](https://github.com/scikit-learn-contrib/imbalanced-learn/pull/1263)** — Wrap callable `sampling_strategy` via picklable `_EncodedSamplingStrategy` in `EasyEnsembleClassifier`, `BalancedBaggingClassifier`, and `BalancedRandomForestClassifier`, fixing `ValueError` crashes on string and non-0-based class labels across single-process and `n_jobs > 1` runs.
