@@ -69,6 +69,7 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 
 ### Open-Source Contributions
 
+- **[EleutherAI/gpt-neox#1659](https://github.com/EleutherAI/gpt-neox/pull/1659)** — Fix `AliBi` cache growth beyond `4x` (`max(seq_len_k, cached_seq_len * 4)`, preventing `RuntimeError`/`IndexError` crashes), convert cached bias to the requested `device`/`dtype`, fix default `mp_rank=0` and `0 <= mp_rank < mp_size` bounds, and delegate `forward()` to `bias()`.
 - **[qdrant/mcp-server-qdrant#227](https://github.com/qdrant/mcp-server-qdrant/pull/227)** — Skip `create_payload_index` in local mode on newly created collections in `QdrantConnector._ensure_collection_exists`, re-validate vectors and missing indexes when losing a concurrent `create_collection` race, and restore TOCTOU race regression coverage.
 - **[open-compass/opencompass#2850](https://github.com/open-compass/opencompass/pull/2850)** — Handle `None`, `int`, and `float` `test_range` values in `SizePartitioner.split_dataset()` and `partition()` (fixing invalid `'None[i: j]'` and `'100[i: j]'` slice strings) and guard `step >= 1` and empty slices against `ZeroDivisionError`.
 - **[skypilot-org/skypilot#11756](https://github.com/skypilot-org/skypilot/pull/11756)** — Initialize `_current_dag` and `_previous_dags` per thread in `_DagContext.__init__` (`sky/dag.py`) to fix cross-thread `with sky.Dag():` stack leaks, and require `nx.is_weakly_connected` in `Dag.is_chain()` so disconnected graphs containing cycles return `False`.
