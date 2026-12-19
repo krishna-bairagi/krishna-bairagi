@@ -69,6 +69,7 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 
 ### Open-Source Contributions
 
+- **[pyg-team/pytorch_geometric#10989](https://github.com/pyg-team/pytorch_geometric/pull/10989)** — Initialize `DocumentRetriever.model_kwargs` to a copied `dict` (defaulting to `{}` when `None`) in `torch_geometric.llm.utils.vectorrag`, fixing `TypeError` crashes on `.query(str)` after `DocumentRetriever.load()` or with precomputed `embedded_docs` and preventing in-place mutation of caller-supplied `model_kwargs`.
 - **[huggingface/datasets#9374](https://github.com/huggingface/datasets/pull/9374)** — Filter retrieval scores with the exact valid-index (`i >= 0`) mask in `get_nearest_examples` / `get_nearest_examples_batch` (fixing score misalignment on non-trailing `-1` sentinels) and forward `**kwargs` in `BaseIndex.search_batch`.
 - **[axolotl-ai-cloud/axolotl#4380](https://github.com/axolotl-ai-cloud/axolotl/pull/4380)** — Clamp `_get_cosine_schedule_with_min_lr_lambda` at `min_lr_ratio` for `current_step >= num_training_steps` (stopping LR rebound back to `max_lr`) and avoid in-place `state_dict` mutation in `JaggedLRRestartScheduler.load_state_dict`.
 - **[ml-explore/mlx-lm#2210](https://github.com/ml-explore/mlx-lm/pull/2210)** — Fix `remove_lora_layers` to restore `DoRALinear`, `LoRASwitchLinear`, `LoRAEmbedding`, `DoRAEmbedding`, and custom `to_lora` fuseable adapters (e.g., `FusedLoRALinear`) instead of only removing `LoRALinear`.
