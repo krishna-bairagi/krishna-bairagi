@@ -69,6 +69,7 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 
 ### Open-Source Contributions
 
+- **[huggingface/datasets#9374](https://github.com/huggingface/datasets/pull/9374)** — Filter retrieval scores with the exact valid-index (`i >= 0`) mask in `get_nearest_examples` / `get_nearest_examples_batch` (fixing score misalignment on non-trailing `-1` sentinels) and forward `**kwargs` in `BaseIndex.search_batch`.
 - **[axolotl-ai-cloud/axolotl#4380](https://github.com/axolotl-ai-cloud/axolotl/pull/4380)** — Clamp `_get_cosine_schedule_with_min_lr_lambda` at `min_lr_ratio` for `current_step >= num_training_steps` (stopping LR rebound back to `max_lr`) and avoid in-place `state_dict` mutation in `JaggedLRRestartScheduler.load_state_dict`.
 - **[ml-explore/mlx-lm#2210](https://github.com/ml-explore/mlx-lm/pull/2210)** — Fix `remove_lora_layers` to restore `DoRALinear`, `LoRASwitchLinear`, `LoRAEmbedding`, `DoRAEmbedding`, and custom `to_lora` fuseable adapters (e.g., `FusedLoRALinear`) instead of only removing `LoRALinear`.
 - **[Nixtla/hierarchicalforecast#529](https://github.com/Nixtla/hierarchicalforecast/pull/529)** — Support sparse `S` with `scipy.sparse.linalg.LinearOperator` projection matrices (fixing `MinTraceSparse` + `intervals_method="bootstrap"` `TypeError` crashes) and fix off-by-one residual block window bounds in `Bootstrap.get_samples`.
