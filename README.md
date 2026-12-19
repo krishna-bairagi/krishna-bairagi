@@ -69,6 +69,7 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 
 ### Open-Source Contributions
 
+- **[sgl-project/sglang#59740](https://github.com/sgl-project/sglang/pull/59740)** — Fix `Xing4_0Detector` JSON argument extraction to return `{}` when `"arguments"`/`"parameters"` are omitted in pure JSON envelopes (instead of leaking `{"name": ...}`) and deserialize JSON-stringified `"arguments"`/`"parameters"` values.
 - **[feast-dev/feast#7404](https://github.com/feast-dev/feast/pull/7404)** — Return CLIP `config.projection_dim` (falling back to `vision_config.hidden_size`) in `MultiModalEmbedder.get_embedding_dim("image")` so auto-generated `FeatureView` schemas match `get_image_features()` output, and return an empty 2-D `float32` array in `_embed_image([])` instead of raising `ValueError`.
 - **[milvus-io/pymilvus#4014](https://github.com/milvus-io/pymilvus/pull/4014)** — Preserve `None` for nullable `FLOAT16_VECTOR` and `BFLOAT16_VECTOR` fields in `Buffer._persist_parquet`, preventing `TypeError` crashes in `np.frombuffer(None, ...)` during Parquet bulk export.
 - **[unslothai/unsloth#24589](https://github.com/unslothai/unsloth/pull/24589)** — Guard cross-document boundary label masking (`start > 0 and n > 0`) in `pack_multimodal_documents`, fixing out-of-bounds `IndexError` on trailing zero-length documents and preventing leading zero-length documents from masking `labels[0, 0]`.
