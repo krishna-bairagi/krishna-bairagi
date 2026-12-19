@@ -69,6 +69,7 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 
 ### Open-Source Contributions
 
+- **[ModelCloud/GPTQModel#10396](https://github.com/ModelCloud/GPTQModel/pull/10396)** — Preserve integer dtypes (`int16`/`int32`/`int64`) in `invert_perm()`, handle empty `local_perms` lists in `compose_final_perm()`, and validate `groupsize > 0` with `ValueError` in `gptqmodel/quantization/gar.py`.
 - **[espnet/espnet#7228](https://github.com/espnet/espnet/pull/7228)** — Reconstruct dataclasses via `dataclasses.fields(data)` (`if f.init`) instead of `dataclasses.astuple(data)` in `espnet2.torch_utils.device_funcs.to_device`, fixing nested dataclass tuple corruption, non-leaf autograd `deepcopy` crashes, and `kw_only=True` / `init=False` `TypeError`s.
 - **[Lightning-AI/LitServe#830](https://github.com/Lightning-AI/LitServe/pull/830)** — Propagate `HTTPException` directly in `StreamingRequestHandler.handle_request()` (fixing `413 Payload too large` and other HTTP errors turning into `500` on streaming endpoints), preserve `headers` in `PickleableHTTPException`, and clean up `RegularRequestHandler._handle_error_response()` unpickling.
 - **[InternLM/lmdeploy#5388](https://github.com/InternLM/lmdeploy/pull/5388)** — Remove colliding `extra_kwargs` keys from `merged` after `merge_gen_config()` in `build_generation_config()` (preventing `TypeError: got multiple values for keyword argument` across serving endpoints when `default_gen_config` overlaps `extra_kwargs`), and guard `_load_hf_generation_config()` against non-object JSON payloads.
