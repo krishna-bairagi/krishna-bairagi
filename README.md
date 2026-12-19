@@ -67,6 +67,8 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 
 ### Open-Source Contributions
 
+- **[Nixtla/mlforecast#889](https://github.com/Nixtla/mlforecast/pull/889)** — Implement `AutoDifferences.stack()` and fix `AutoDifferences.take()` step alignment so `inverse_transform_fitted` preserves exact fitted values across distributed partitions and subset slicing.
+- **[embeddings-benchmark/mteb#6431](https://github.com/embeddings-benchmark/mteb/pull/6431)** — Handle nullable `None` titles in `_corpus_to_dict` and corpus dataloaders, fixing `TypeError` and `_custom_collate_fn` `ValueError` crashes on retrieval datasets.
 - **[sktime/sktime#12351](https://github.com/sktime/sktime/pull/12351)** — Fix `MiddleOutReconciler` `AttributeError` crash at top/root level (`middle_level=0` / `-n_levels`) when `middle_bottom_reconciler` uses its default `None`.
 - **[kornia/kornia#7090](https://github.com/kornia/kornia/pull/7090)** — Align batched `BrownConradyTransform` / `BrownConradyModel` camera parameters across higher-rank `(B, H, W, 2)` grids and single `(2,)` points, fixing silent cross-camera row mixing (`B == H`) and broadcast crashes.
 - **[optuna/optuna#7042](https://github.com/optuna/optuna/pull/7042)** — Fix `_tell_with_warning` and `_check_values_are_feasible` to treat `str`/`bytes`/`bytearray` as scalar values (preventing silent byte-code completion like `b"a" -> 97.0`) and check `math.isnan` on cast floats.
