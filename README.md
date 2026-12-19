@@ -69,6 +69,7 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 
 ### Open-Source Contributions
 
+- **[InternLM/lmdeploy#5388](https://github.com/InternLM/lmdeploy/pull/5388)** — Remove colliding `extra_kwargs` keys from `merged` after `merge_gen_config()` in `build_generation_config()` (preventing `TypeError: got multiple values for keyword argument` across serving endpoints when `default_gen_config` overlaps `extra_kwargs`), and guard `_load_hf_generation_config()` against non-object JSON payloads.
 - **[EleutherAI/gpt-neox#1659](https://github.com/EleutherAI/gpt-neox/pull/1659)** — Fix `AliBi` cache growth beyond `4x` (`max(seq_len_k, cached_seq_len * 4)`, preventing `RuntimeError`/`IndexError` crashes), convert cached bias to the requested `device`/`dtype`, fix default `mp_rank=0` and `0 <= mp_rank < mp_size` bounds, and delegate `forward()` to `bias()`.
 - **[qdrant/mcp-server-qdrant#227](https://github.com/qdrant/mcp-server-qdrant/pull/227)** — Skip `create_payload_index` in local mode on newly created collections in `QdrantConnector._ensure_collection_exists`, re-validate vectors and missing indexes when losing a concurrent `create_collection` race, and restore TOCTOU race regression coverage.
 - **[open-compass/opencompass#2850](https://github.com/open-compass/opencompass/pull/2850)** — Handle `None`, `int`, and `float` `test_range` values in `SizePartitioner.split_dataset()` and `partition()` (fixing invalid `'None[i: j]'` and `'100[i: j]'` slice strings) and guard `step >= 1` and empty slices against `ZeroDivisionError`.
