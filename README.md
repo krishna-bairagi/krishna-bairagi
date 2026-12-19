@@ -69,6 +69,8 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 
 ### Open-Source Contributions
 
+- **[Nixtla/hierarchicalforecast#529](https://github.com/Nixtla/hierarchicalforecast/pull/529)** — Support sparse `S` with `scipy.sparse.linalg.LinearOperator` projection matrices (fixing `MinTraceSparse` + `intervals_method="bootstrap"` `TypeError` crashes) and fix off-by-one residual block window bounds in `Bootstrap.get_samples`.
+- **[Nixtla/neuralforecast#1852](https://github.com/Nixtla/neuralforecast/pull/1852)** — Compute independent `1 - q` error quantiles for `q < 0.5` in `add_conformal_error_intervals`, fixing wrong and inverted lower conformal bounds on single-sided, asymmetric, and unsorted `quantiles`.
 - **[scikit-learn-contrib/imbalanced-learn#1263](https://github.com/scikit-learn-contrib/imbalanced-learn/pull/1263)** — Wrap callable `sampling_strategy` via picklable `_EncodedSamplingStrategy` in `EasyEnsembleClassifier`, `BalancedBaggingClassifier`, and `BalancedRandomForestClassifier`, fixing `ValueError` crashes on string and non-0-based class labels across single-process and `n_jobs > 1` runs.
 - **[lightly-ai/lightly#2133](https://github.com/lightly-ai/lightly/pull/2133)** — Forward `vf_prob` and color-jitter arguments to `VICRegLTransform` local views (stopping unintended 50% vertical flipping when `vf_prob=0.0`) and compute exact in-bounds grid cell centers in `RandomResizedCropAndFlip.location_to_NxN_grid`.
 - **[skops-dev/skops#578](https://github.com/skops-dev/skops/pull/578)** — Preserve 0-D (`shape == ()`) NumPy object arrays on dump/load and reject mismatched 0-D shapes in `_get_object_array_cells`, fixing `AttributeError`, `KeyError`, and tuple-to-list corruption.
