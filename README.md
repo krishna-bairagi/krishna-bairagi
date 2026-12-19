@@ -61,6 +61,8 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 
 ### Open-Source Contributions
 
+- **[567-labs/instructor#3260](https://github.com/567-labs/instructor/pull/3260)** — Remove redundant post-stream `model_validate` in `PartialBase.model_from_chunks[_async]`, eliminating duplicate validator calls, unfiltered-kwargs `TypeError` crashes, and spurious whitespace-only `ValidationError`s.
+- **[stanfordnlp/dspy#11146](https://github.com/stanfordnlp/dspy/pull/11146)** — Fix `COPRO._check_candidates_equal` to compare Pydantic v2 `FieldInfo.json_schema_extra` metadata instead of object identity so `COPRO._drop_duplicates` deduplicates equal candidate programs.
 - **[huggingface/sentence-transformers#4644](https://github.com/huggingface/sentence-transformers/pull/4644)** — Track per-component step counts in `BaseTrainer` loss component logging, fixing `NaN` logs on scalar-loss windows and skewed averages in multi-task dict-loss training (`GlobalOrthogonalRegularizationLoss`, `SpladeLoss`).
 - **[pipecat-ai/pipecat#7534](https://github.com/pipecat-ai/pipecat/pull/7534)** — Fix `RealtimeContextSync` tracking of messages without provider items across `_handle_messages_append` and context-only `_edit_conversation` reorders.
 - **[livekit/agents#9326](https://github.com/livekit/agents/pull/9326)** — Keep `FunctionCall` / `FunctionCallOutput` pairs intact across summarization boundaries and exclude prior summary messages from `keep_last_turns` in `ChatContext._summarize()`.
