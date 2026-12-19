@@ -66,6 +66,8 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 
 ### Open-Source Contributions
 
+- **[sktime/sktime#12351](https://github.com/sktime/sktime/pull/12351)** — Fix `MiddleOutReconciler` `AttributeError` crash at top/root level (`middle_level=0` / `-n_levels`) when `middle_bottom_reconciler` uses its default `None`.
+- **[kornia/kornia#7090](https://github.com/kornia/kornia/pull/7090)** — Align batched `BrownConradyTransform` / `BrownConradyModel` camera parameters across higher-rank `(B, H, W, 2)` grids and single `(2,)` points, fixing silent cross-camera row mixing (`B == H`) and broadcast crashes.
 - **[optuna/optuna#7042](https://github.com/optuna/optuna/pull/7042)** — Fix `_tell_with_warning` and `_check_values_are_feasible` to treat `str`/`bytes`/`bytearray` as scalar values (preventing silent byte-code completion like `b"a" -> 97.0`) and check `math.isnan` on cast floats.
 - **[obss/sahi#1571](https://github.com/obss/sahi/pull/1571)** — Skip empty clipped polygons and zero-area degenerate annotations in `Coco.get_coco_with_clipped_bboxes()`, fixing `TypeError: Coco bounding box not set` and `ValueError` crashes.
 - **[vibrantlabsai/ragas#3289](https://github.com/vibrantlabsai/ragas/pull/3289)** — Support synchronous `embed_text` in `SimpleInMemoryExampleStore._get_embedding()`, fixing `AttributeError` crashes in `DynamicFewShotPrompt` and `SimpleLLMMetric.align()` with modern `BaseRagasEmbedding` and `EmbeddingWrapper`.
