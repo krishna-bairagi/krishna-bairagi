@@ -25,6 +25,7 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 #### Full-Stack AI Applications
 | Repository | Description | Live Demo | Stack |
 |---|---|---|---|
+| **[rag-eval-observability-app](https://github.com/krishna-bairagi/rag-eval-observability-app)** | Full-stack Hybrid RAG & Agent Evaluation Studio comparing Dense, BM25, RRF, and DBSF retrieval with sentence-level groundedness judging, PII/injection guardrails, and Recall/MRR/NDCG benchmarks | **[Live App](https://rag-eval-observability-app.vercel.app)** | FastAPI, React, TypeScript, Hybrid RAG, Evals, Vercel |
 | **[ai-interview-studio-app](https://github.com/krishna-bairagi/ai-interview-studio-app)** | Full-stack autonomous AI technical & behavioral interview studio with WebSocket streaming, voice mode, live rubric scorecard, and transcript export | **[Live App](https://ai-interview-studio-app.vercel.app)** | FastAPI, WebSockets, React, TypeScript, Vercel |
 | **[ecommerce-multiagent-copilot-app](https://github.com/krishna-bairagi/ecommerce-multiagent-copilot-app)** | Full-stack multi-agent home-decor e-commerce copilot with hybrid catalog search, side-by-side comparison, room advisor, and live agent trace + guardrail UI | **[Live App](https://ecommerce-multiagent-copilot-app.vercel.app)** | FastAPI, React, TypeScript, Multi-Agent, RAG, Vercel |
 | **[Medical-Appointment-Scheduling-Agent](https://github.com/krishna-bairagi/Medical-Appointment-Scheduling-Agent)** | Conversational medical appointment scheduler with Calendly-style slot recommendation, Gemini rewrite, and TF-IDF RAG clinic FAQ retrieval | — | FastAPI, React, Gemini, scikit-learn |
@@ -58,6 +59,8 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 
 ### Open-Source Contributions
 
+- **[livekit/agents#9326](https://github.com/livekit/agents/pull/9326)** — Keep `FunctionCall` / `FunctionCallOutput` pairs intact across summarization boundaries and exclude prior summary messages from `keep_last_turns` in `ChatContext._summarize()`.
+- **[qdrant/fastembed#1022](https://github.com/qdrant/fastembed/pull/1022)** — Fix `CoreMLRunner` zero-width token sequence routing and `ZeroDivisionError` in CPU fallback.
 - **[qdrant/qdrant-client#1812](https://github.com/qdrant/qdrant-client/pull/1812)** — Reject invalid or non-finite MMR `diversity` and naive relevance-feedback parameters in local mode query validation (`QdrantLocal`, `AsyncQdrantLocal`, `LocalCollection`), matching Qdrant server schema checks.
 
 ---
