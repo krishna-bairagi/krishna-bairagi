@@ -68,6 +68,8 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 
 ### Open-Source Contributions
 
+- **[shap/shap#5429](https://github.com/shap/shap/pull/5429)** — Handle single-feature `(n, 1)` covariance matrices (`np.atleast_2d`) and 1-D / `pd.Series` inputs in correlation-dependent `LinearExplainer`, fixing `ValueError` and `IndexError` crashes.
+- **[Nixtla/statsforecast#1388](https://github.com/Nixtla/statsforecast/pull/1388)** — Fix `tbats_selection` validation guard (`use_trend is False`) so `AutoTBATS(use_damped_trend=True)` with default `use_trend=None` selects damped-trend models instead of raising `ValueError`.
 - **[Nixtla/mlforecast#889](https://github.com/Nixtla/mlforecast/pull/889)** — Implement `AutoDifferences.stack()` and fix `AutoDifferences.take()` step alignment so `inverse_transform_fitted` preserves exact fitted values across distributed partitions and subset slicing.
 - **[embeddings-benchmark/mteb#6431](https://github.com/embeddings-benchmark/mteb/pull/6431)** — Handle nullable `None` titles in `_corpus_to_dict` and corpus dataloaders, fixing `TypeError` and `_custom_collate_fn` `ValueError` crashes on retrieval datasets.
 - **[sktime/sktime#12351](https://github.com/sktime/sktime/pull/12351)** — Fix `MiddleOutReconciler` `AttributeError` crash at top/root level (`middle_level=0` / `-n_levels`) when `middle_bottom_reconciler` uses its default `None`.
