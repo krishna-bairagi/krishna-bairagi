@@ -64,6 +64,8 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 
 ### Open-Source Contributions
 
+- **[optuna/optuna#7042](https://github.com/optuna/optuna/pull/7042)** — Fix `_tell_with_warning` and `_check_values_are_feasible` to treat `str`/`bytes`/`bytearray` as scalar values (preventing silent byte-code completion like `b"a" -> 97.0`) and check `math.isnan` on cast floats.
+- **[obss/sahi#1571](https://github.com/obss/sahi/pull/1571)** — Skip empty clipped polygons and zero-area degenerate annotations in `Coco.get_coco_with_clipped_bboxes()`, fixing `TypeError: Coco bounding box not set` and `ValueError` crashes.
 - **[vibrantlabsai/ragas#3289](https://github.com/vibrantlabsai/ragas/pull/3289)** — Support synchronous `embed_text` in `SimpleInMemoryExampleStore._get_embedding()`, fixing `AttributeError` crashes in `DynamicFewShotPrompt` and `SimpleLLMMetric.align()` with modern `BaseRagasEmbedding` and `EmbeddingWrapper`.
 - **[confident-ai/deepeval#4201](https://github.com/confident-ai/deepeval/pull/4201)** — Traverse `VerdictNode.child` / `ConversationalVerdictNode.child` in `is_valid_dag()` and `extract_required_params()`, fixing missed downstream `evaluation_params` validation and undetected post-judgement DAG cycles.
 - **[567-labs/instructor#3260](https://github.com/567-labs/instructor/pull/3260)** — Remove redundant post-stream `model_validate` in `PartialBase.model_from_chunks[_async]`, eliminating duplicate validator calls, unfiltered-kwargs `TypeError` crashes, and spurious whitespace-only `ValidationError`s.
