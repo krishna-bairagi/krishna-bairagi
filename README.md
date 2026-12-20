@@ -70,6 +70,7 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 
 ### Open-Source Contributions
 
+- **[explosion/wasabi#51](https://github.com/explosion/wasabi/pull/51)** — Fix `wasabi/printer.py` (`(self.no_print or no_print) and exits != 0` precedence bug and `Printer.loading()` `BaseException` cleanup + `join()`) and `wasabi/tables.py` (non-string `widths="auto"` in `row()` and single-use `Iterable` materialization in `table()`/`row()`).
 - **[Lightning-AI/torchmetrics#3803](https://github.com/Lightning-AI/torchmetrics/pull/3803)** — Fix `calculate_entropy()` (`p.numel() == 1` instead of always-false `p.size() == 1`) and `calculate_generalized_mean()` (integer tensors, numeric `p=0` geometric limit, tolerance-negative `NaN` clamp, and error message typo) in `src/torchmetrics/functional/clustering/utils.py`.
 - **[chroma-core/chroma#8108](https://github.com/chroma-core/chroma/pull/8108)** — Fix `normalize_sparse_vector()` (`chromadb/utils/sparse_embedding_utils.py`): validate `indices`, `values`, and `labels` lengths before the empty short-circuit and `zip()` to prevent silent truncation, and preserve explicit empty `labels=[]`.
 - **[dottxt-ai/outlines#2124](https://github.com/dottxt-ai/outlines/pull/2124)** — Fix `set_additional_properties_false_json_schema()` (`src/outlines/models/utils.py`): walk only JSON Schema subschema positions so literal JSON objects inside `default`, `const`, `enum`, and `examples` containing `"type": "object"` are not mutated with `"additionalProperties": False`.
