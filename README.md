@@ -2,7 +2,7 @@
 
 **AI/ML Engineer — LLM Post-Training, Inference Optimization, Multi-Agent Systems, Hybrid Retrieval & Real-Time Voice AI**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-v0--krishna--bairagi.vercel.app-111827?style=flat&logo=vercel&logoColor=white)](https://v0-krishna-bairagi.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-krishna--bairagi--portfolio.vercel.app-111827?style=flat&logo=vercel&logoColor=white)](https://krishna-bairagi-portfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Krishna%20Bairagi-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krishna-bairagi/)
 [![Email](https://img.shields.io/badge/Email-krishnabairagi2001%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:krishnabairagi2001@gmail.com)
 [![Location](https://img.shields.io/badge/Location-Gurugram%2C%20India-1F2937?style=flat)](#)
@@ -33,7 +33,7 @@ AI/ML Engineer at **Ethara.AI** building production LLM post-training & inferenc
 | **[llm-post-training-studio-app](https://github.com/krishna-bairagi/llm-post-training-studio-app)** | Live Studio ([Demo](https://llm-post-training-studio-app.vercel.app)) | Interactive GRPO/DPO/SimPO alignment curves, 8B–70B LoRA/QLoRA GPU VRAM planner, and INT8/INT4 quantization SQNR & outlier lab | FastAPI, React, TypeScript, Vercel |
 | **[langgraph-agent-studio-app](https://github.com/krishna-bairagi/langgraph-agent-studio-app)** | Live Studio ([Demo](https://langgraph-agent-studio-app.vercel.app)) | Interactive cyclic `StateGraph` debugger with checkpoint time-travel, state forking, HITL interrupts, and 10-scenario guardrail benchmark | FastAPI, React, TypeScript, Vercel |
 
-> More projects & interactive demos: [Portfolio](https://v0-krishna-bairagi.vercel.app) · [All Repositories](https://github.com/krishna-bairagi?tab=repositories)
+> More projects & interactive demos: [Live Portfolio](https://krishna-bairagi-portfolio.vercel.app) · [All Repositories](https://github.com/krishna-bairagi?tab=repositories)
 
 ---
 
