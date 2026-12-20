@@ -69,6 +69,7 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 
 ### Open-Source Contributions
 
+- **[vllm-project/vllm-ascend#27249](https://github.com/vllm-project/vllm-ascend/pull/27249)** — Cycle over `sorted(self.numa_to_cpu_map)` in `CpuAlloc.extend_numa()` (fixing non-contiguous NUMA node lookup and `defaultdict` phantom-key pollution that affects `bind_memory()`), and raise clear `RuntimeError`s on empty or malformed `npu-smi info -m` output in `DeviceInfo.get_npu_map_info()`.
 - **[automl/SMAC3#1423](https://github.com/automl/SMAC3/pull/1423)** — Guard zero predicted standard deviation (`std == 0.0`) in `PI._compute()` (matching `EI` and `EIPS`) to prevent `0.0 / 0.0 -> NaN` acquisition values and divide-by-zero warnings when evaluating already-observed configurations.
 - **[open-compass/VLMEvalKit#1984](https://github.com/open-compass/VLMEvalKit/pull/1984)** — Guard empty `base_dir` in `decode_base64_to_image_file()` (fixing `FileNotFoundError` on bare filenames), clamp dimensions to `>= 1` in `resize_image_by_factor()` and `rescale_img()` (fixing PIL `ValueError` and `(-1, -1)` `UnboundLocalError`), and break at `(1, 1)` in `encode_image_to_base64()` to prevent infinite resize loops.
 - **[InternLM/xtuner#2498](https://github.com/InternLM/xtuner/pull/2498)** — Fix Python `-0:` slice corruption and `RuntimeError` crashes in `convert_padded_to_packed()` and `convert_packed_to_padded()` (`xtuner/v1/data_proto/utils.py`) when `padding_side="left"` contains zero-length sequences, and handle empty batches cleanly.
