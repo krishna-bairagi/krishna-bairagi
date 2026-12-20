@@ -69,6 +69,7 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 
 ### Open-Source Contributions
 
+- **[pyannote/pyannote-audio#2124](https://github.com/pyannote/pyannote-audio/pull/2124)** — Use `dtype=int` instead of `np.int8` in `BaseClustering.constrained_argmax()` (preventing `OverflowError` and negative label wraparound when clustering >= 128 speakers), and fall back to `0.0` for all-`NaN` or empty `soft_clusters` so `linear_sum_assignment` does not raise `ValueError`.
 - **[neuml/txtai#1966](https://github.com/neuml/txtai/pull/1966)** — Run task `finalize()` inside `try ... finally` in `Workflow.__call__()` (ensuring cleanup on early generator exit and task exceptions), exclude `Mapping` inputs from slice chunking in `Workflow.chunk()` (fixing `KeyError: slice(...)`), and pass `default=1` in `Workflow.__init__()` for empty task lists.
 - **[vllm-project/vllm-ascend#27249](https://github.com/vllm-project/vllm-ascend/pull/27249)** — Cycle over `sorted(self.numa_to_cpu_map)` in `CpuAlloc.extend_numa()` (fixing non-contiguous NUMA node lookup and `defaultdict` phantom-key pollution that affects `bind_memory()`), and raise clear `RuntimeError`s on empty or malformed `npu-smi info -m` output in `DeviceInfo.get_npu_map_info()`.
 - **[automl/SMAC3#1423](https://github.com/automl/SMAC3/pull/1423)** — Guard zero predicted standard deviation (`std == 0.0`) in `PI._compute()` (matching `EI` and `EIPS`) to prevent `0.0 / 0.0 -> NaN` acquisition values and divide-by-zero warnings when evaluating already-observed configurations.
