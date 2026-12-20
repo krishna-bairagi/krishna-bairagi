@@ -70,6 +70,7 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 
 ### Open-Source Contributions
 
+- **[optuna/optunahub#161](https://github.com/optuna/optunahub/pull/161)** — Fix `optunahub/hub.py` (SCP-style SSH `base_url` double-colon handling & `_extract_hostname()` validation) and `optunahub/_conf.py` (ignore empty cache env vars per XDG spec).
 - **[explosion/catalogue#76](https://github.com/explosion/catalogue/pull/76)** — Fix `catalogue/__init__.py`: preserve falsy entry-point values in `Registry.get()`, check entry-point membership lazily in `Registry.__contains__()` without calling `load()`, and catch `OSError` in `Registry.find()` for dynamic/source-less functions.
 - **[explosion/wasabi#51](https://github.com/explosion/wasabi/pull/51)** — Fix `wasabi/printer.py` (`(self.no_print or no_print) and exits != 0` precedence bug and `Printer.loading()` `BaseException` cleanup + `join()`) and `wasabi/tables.py` (non-string `widths="auto"` in `row()` and single-use `Iterable` materialization in `table()`/`row()`).
 - **[Lightning-AI/torchmetrics#3803](https://github.com/Lightning-AI/torchmetrics/pull/3803)** — Fix `calculate_entropy()` (`p.numel() == 1` instead of always-false `p.size() == 1`) and `calculate_generalized_mean()` (integer tensors, numeric `p=0` geometric limit, tolerance-negative `NaN` clamp, and error message typo) in `src/torchmetrics/functional/clustering/utils.py`.
