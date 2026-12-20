@@ -69,6 +69,7 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 
 ### Open-Source Contributions
 
+- **[automl/SMAC3#1423](https://github.com/automl/SMAC3/pull/1423)** — Guard zero predicted standard deviation (`std == 0.0`) in `PI._compute()` (matching `EI` and `EIPS`) to prevent `0.0 / 0.0 -> NaN` acquisition values and divide-by-zero warnings when evaluating already-observed configurations.
 - **[open-compass/VLMEvalKit#1984](https://github.com/open-compass/VLMEvalKit/pull/1984)** — Guard empty `base_dir` in `decode_base64_to_image_file()` (fixing `FileNotFoundError` on bare filenames), clamp dimensions to `>= 1` in `resize_image_by_factor()` and `rescale_img()` (fixing PIL `ValueError` and `(-1, -1)` `UnboundLocalError`), and break at `(1, 1)` in `encode_image_to_base64()` to prevent infinite resize loops.
 - **[InternLM/xtuner#2498](https://github.com/InternLM/xtuner/pull/2498)** — Fix Python `-0:` slice corruption and `RuntimeError` crashes in `convert_padded_to_packed()` and `convert_packed_to_padded()` (`xtuner/v1/data_proto/utils.py`) when `padding_side="left"` contains zero-length sequences, and handle empty batches cleanly.
 - **[mistralai/mistral-common#594](https://github.com/mistralai/mistral-common/pull/594)** — Preserve caller-supplied `random_seed` and reject conflicting `seed` + `random_seed` inputs in `SpeechRequest.from_openai()` and `TranscriptionRequest.from_openai()` (matching `ChatCompletionRequest.from_openai()`), and raise a clear `ValueError` instead of a raw `KeyError` when a dict `voice` omits `"id"`.
