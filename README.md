@@ -52,6 +52,7 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 #### Multi-Agent Systems, Voice AI, Retrieval & Evaluation
 | Repository | Description | Stack |
 |---|---|---|
+| **[mcp-agent-orchestrator-sdk](https://github.com/krishna-bairagi/mcp-agent-orchestrator-sdk)** | Zero-dependency, async-ready Python SDK for Model Context Protocol (MCP) multi-agent tool orchestration with BM25 tool discovery, strict JSON Schema validation, prompt-injection/path-traversal guardrails, per-tool circuit breakers with automatic failover, and OpenTelemetry OTLP tracing | MCP, JSON-RPC 2.0, Multi-Agent, BM25, OpenTelemetry, Python |
 | **[langgraph-multi-agent-rag](https://github.com/krishna-bairagi/langgraph-multi-agent-rag)** | Stateful LangGraph `StateGraph` RAG pipeline with input/output guardrails, document grading, query rewrite fallback, running summarization, and FastAPI | LangGraph, FastAPI, Hybrid RAG, Guardrails |
 | **[livekit-voice-agent-starter](https://github.com/krishna-bairagi/livekit-voice-agent-starter)** | Real-time Voice AI starter (`ASR → LLM → TTS`) with LiveKit, ElevenLabs, structured multi-turn dialogue state, barge-in handling, and turn latency telemetry | LiveKit, ElevenLabs, WebRTC, Asyncio |
 | **[qdrant-hybrid-search-toolkit](https://github.com/krishna-bairagi/qdrant-hybrid-search-toolkit)** | Qdrant dense + stateful BM25 sparse hybrid search (`RRF` / `DBSF`), progressive fallback, and IR evaluator (`Recall@k`, `Precision@k`, `MRR@k`, `NDCG@k`) | Qdrant, BM25, RRF, DBSF, NumPy |
