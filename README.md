@@ -69,6 +69,7 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 
 ### Open-Source Contributions
 
+- **[mlc-ai/mlc-llm#3648](https://github.com/mlc-ai/mlc-llm/pull/3648)** — Preserve `config.kwargs` in `ConfigOverrideBase.apply()` (preventing model overrides from wiping extra HuggingFace config fields such as `vision_config` and `rope_theta`) and filter `ConfigBase.from_dict()` to `field.init and field.name != "kwargs"` to fix `TypeError` crashes on `"kwargs"` keys and `init=False` fields.
 - **[pyro-ppl/pyro#3536](https://github.com/pyro-ppl/pyro/pull/3536)** — Apply matching states in `PyroOptim.set_state()` immediately to already-initialized optimizers/schedulers in `self.optim_objs`, and copy `optim_args` in `PyroLRScheduler.__init__()` so caller configuration dictionaries are not mutated in place.
 - **[lightgbm-org/LightGBM#7598](https://github.com/lightgbm-org/LightGBM/pull/7598)** — Check `all(...)` over `evaluation_result_list` in `_EarlyStoppingCallback._init()` so multi-metric training-only `valid_sets` disable early stopping and emit the expected warning, and reject scalar `NaN` `min_delta` via `not (self.min_delta >= 0)`.
 - **[ModelCloud/GPTQModel#10396](https://github.com/ModelCloud/GPTQModel/pull/10396)** — Preserve integer dtypes (`int16`/`int32`/`int64`) in `invert_perm()`, handle empty `local_perms` lists in `compose_final_perm()`, and validate `groupsize > 0` with `ValueError` in `gptqmodel/quantization/gar.py`.
