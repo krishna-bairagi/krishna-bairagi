@@ -39,6 +39,7 @@ AI/ML Research Engineer at **Ethara.AI** building production LLM post-training &
 
 ### Merged Open-Source Contributions
 
+- **[ModelCloud/GPTQModel#10396](https://github.com/ModelCloud/GPTQModel/pull/10396)** — Preserved integer dtypes in `invert_perm` and guarded empty/non-positive inputs in GAR quantization.
 - **[modelscope/FunASR#4150](https://github.com/modelscope/FunASR/pull/4150)** — Fixed EOS-only, zero-sum alpha, excess-fire, and in-place mutation edge cases in `ts_prediction_lfr6_standard`.
 - **[neuml/txtai#1966](https://github.com/neuml/txtai/pull/1966)** — Run workflow finalizers on early exit/errors and handle mapping and empty-task workflows cleanly.
 - **[QwenAudio/SenseVoice#380](https://github.com/QwenAudio/SenseVoice/pull/380)** — Fixed device placement and empty-input edge cases in `ctc_forced_align`.
