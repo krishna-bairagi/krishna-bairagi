@@ -39,6 +39,8 @@ AI/ML Engineer at **Ethara.AI** building production LLM post-training & inferenc
 
 ### Merged Open-Source Contributions
 
+- **[neuml/txtai#1966](https://github.com/neuml/txtai/pull/1966)** — Run workflow finalizers on early exit/errors and handle mapping and empty-task workflows cleanly.
+- **[QwenAudio/SenseVoice#380](https://github.com/QwenAudio/SenseVoice/pull/380)** — Fixed device placement and empty-input edge cases in `ctc_forced_align`.
 - **[ludwig-ai/ludwig#4227](https://github.com/ludwig-ai/ludwig/pull/4227)** — Fixed gradient flow (`old_log_probs.detach()`), singleton-group `NaN` standard deviation, and the Schulman unbiased KL estimator in `grpo_loss` (`ludwig/modules/preference_loss.py`).
 - **[wenet-e2e/wenet#2843](https://github.com/wenet-e2e/wenet/pull/2843)** — Guarded `torch.randint` bounds in `add_optional_chunk_mask` (`wenet/utils/mask.py`) to prevent runtime crashes on short streaming ASR sequences.
 - **[embeddings-benchmark/mteb#6431](https://github.com/embeddings-benchmark/mteb/pull/6431)** — Handled `None` document titles cleanly in `_corpus_to_dict` and retrieval corpus dataloaders.
