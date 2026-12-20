@@ -3,7 +3,7 @@
 **AI/ML Engineer — LLM Post-Training, Inference Optimization, Multi-Agent Systems, Hybrid Retrieval & Real-Time Voice AI**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-v0--krishna--bairagi.vercel.app-111827?style=flat&logo=vercel&logoColor=white)](https://v0-krishna-bairagi.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Krishna%20Bairagi-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krishna-bairagi-bb1b11178)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Krishna%20Bairagi-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krishna-bairagi/)
 [![Email](https://img.shields.io/badge/Email-krishnabairagi2001%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:krishnabairagi2001@gmail.com)
 [![Location](https://img.shields.io/badge/Location-Gurugram%2C%20India-1F2937?style=flat)](#)
 
