@@ -69,6 +69,7 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 
 ### Open-Source Contributions
 
+- **[pyro-ppl/pyro#3536](https://github.com/pyro-ppl/pyro/pull/3536)** — Apply matching states in `PyroOptim.set_state()` immediately to already-initialized optimizers/schedulers in `self.optim_objs`, and copy `optim_args` in `PyroLRScheduler.__init__()` so caller configuration dictionaries are not mutated in place.
 - **[lightgbm-org/LightGBM#7598](https://github.com/lightgbm-org/LightGBM/pull/7598)** — Check `all(...)` over `evaluation_result_list` in `_EarlyStoppingCallback._init()` so multi-metric training-only `valid_sets` disable early stopping and emit the expected warning, and reject scalar `NaN` `min_delta` via `not (self.min_delta >= 0)`.
 - **[ModelCloud/GPTQModel#10396](https://github.com/ModelCloud/GPTQModel/pull/10396)** — Preserve integer dtypes (`int16`/`int32`/`int64`) in `invert_perm()`, handle empty `local_perms` lists in `compose_final_perm()`, and validate `groupsize > 0` with `ValueError` in `gptqmodel/quantization/gar.py`.
 - **[espnet/espnet#7228](https://github.com/espnet/espnet/pull/7228)** — Reconstruct dataclasses via `dataclasses.fields(data)` (`if f.init`) instead of `dataclasses.astuple(data)` in `espnet2.torch_utils.device_funcs.to_device`, fixing nested dataclass tuple corruption, non-leaf autograd `deepcopy` crashes, and `kw_only=True` / `init=False` `TypeError`s.
