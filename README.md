@@ -43,6 +43,7 @@ AI/ML Engineer at **Ethara.AI** architecting production-grade multi-agent system
 #### LLM Training, Post-Training & Model Optimization
 | Repository | Description | Stack |
 |---|---|---|
+| **[llm-speculative-decoding-lab](https://github.com/krishna-bairagi/llm-speculative-decoding-lab)** | Lossless LLM speculative decoding (Leviathan/Chen rejection sampling), Medusa/SpecInfer tree verification with causal ancestor masks, prefix-sharing paged KV-cache rollback, adaptive `γ` control, and analytical-vs-empirical speedup benchmarks | PyTorch, NumPy, Speculative Decoding, KV-Cache, LLM Inference |
 | **[grpo-dpo-post-training-lab](https://github.com/krishna-bairagi/grpo-dpo-post-training-lab)** | From-scratch PyTorch GRPO (RLVR), DPO, and SimPO post-training lab with programmatic verifiers, unbiased `pass@k`, and multi-GPU TRL recipes | PyTorch, GRPO, DPO, RLVR, TRL |
 | **[llm-lora-finetuning-workbench](https://github.com/krishna-bairagi/llm-lora-finetuning-workbench)** | PyTorch LoRA/QLoRA fine-tuning workbench with from-scratch `LoRALinear` merge/unmerge verification, SFT `-100` prompt masking, rank-sweep benchmarks, and HF PEFT GPU configs | PyTorch, LoRA, QLoRA, PEFT, Transformers |
 | **[model-quantization-onnx-bench](https://github.com/krishna-bairagi/model-quantization-onnx-bench)** | PyTorch INT8 per-channel & INT4 group-wise bit-packed weight quantization, SQNR/cosine drift diagnostics, ONNX Runtime parity, and P50/P90/P99 latency benchmarking | PyTorch, ONNX, ONNX Runtime, INT4, INT8 |
