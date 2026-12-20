@@ -1,13 +1,13 @@
 # Krishna Bairagi
 
-**AI/ML Engineer — LLM Post-Training, Inference Optimization, Multi-Agent Systems, Hybrid Retrieval & Real-Time Voice AI**
+**AI/ML Research Engineer — LLM Post-Training, Inference Optimization, Multi-Agent Systems, Hybrid Retrieval & Real-Time Voice AI**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-krishna--bairagi--portfolio.vercel.app-111827?style=flat&logo=vercel&logoColor=white)](https://krishna-bairagi-portfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Krishna%20Bairagi-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krishna-bairagi/)
 [![Email](https://img.shields.io/badge/Email-krishnabairagi2001%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:krishnabairagi2001@gmail.com)
 [![Location](https://img.shields.io/badge/Location-Gurugram%2C%20India-1F2937?style=flat)](#)
 
-AI/ML Engineer at **Ethara.AI** building production LLM post-training & inference pipelines (LoRA/QLoRA, DPO, GRPO/RLVR, speculative decoding), stateful multi-agent & hybrid RAG systems, and low-latency streaming voice AI across AWS, GCP, and Azure.
+AI/ML Research Engineer at **Ethara.AI** building production LLM post-training & inference pipelines (LoRA/QLoRA, DPO, GRPO/RLVR, speculative decoding), stateful multi-agent & hybrid RAG systems, and low-latency streaming voice AI across AWS, GCP, and Azure.
 
 ---
 
