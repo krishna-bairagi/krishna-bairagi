@@ -39,6 +39,7 @@ AI/ML Research Engineer at **Ethara.AI** building production LLM post-training &
 
 ### Merged Open-Source Contributions
 
+- **[mistralai/mistral-common#594](https://github.com/mistralai/mistral-common/pull/594)** — Fixed `seed`/`random_seed` handling and voice dict validation in `from_openai` audio transcription/chat requests.
 - **[huggingface/sentence-transformers#4644](https://github.com/huggingface/sentence-transformers/pull/4644)** — Fixed `NaN` / zero-division loss component logging in `BaseTrainer` when only scalar losses ran.
 - **[ModelCloud/GPTQModel#10478](https://github.com/ModelCloud/GPTQModel/pull/10478)** & **[#10396](https://github.com/ModelCloud/GPTQModel/pull/10396)** — Fixed monotonic NVFP4 E4M3 scale saturation for large finite inputs (`_nearest_grid_index`) and preserved integer dtypes in GAR quantization (`invert_perm`).
 - **[pyro-ppl/numpyro#2507](https://github.com/pyro-ppl/numpyro/pull/2507)** — Propagated `NaN` to both HPDI bounds in `hpdi` and weighted/unweighted `summary` diagnostics.
