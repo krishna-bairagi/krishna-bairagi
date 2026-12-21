@@ -39,6 +39,8 @@ AI/ML Research Engineer at **Ethara.AI** building production LLM post-training &
 
 ### Merged Open-Source Contributions
 
+- **[mlfoundations/open_clip#1322](https://github.com/mlfoundations/open_clip/pull/1322)** — Fixed per-sample `LogMelFrontend` `top_db` clamping and empty-waveform handling in `resample` and `AudioPreprocess`.
+- **[Neywa-Labs/mlx-audio#1344](https://github.com/Neywa-Labs/mlx-audio/pull/1344)** — Aligned `ISTFTCache` trimming/padding with `istft` and fixed `compute_deltas_kaldi` edge cases.
 - **[mistralai/mistral-common#594](https://github.com/mistralai/mistral-common/pull/594)** — Fixed `seed`/`random_seed` handling and voice dict validation in `from_openai` audio transcription/chat requests.
 - **[huggingface/sentence-transformers#4644](https://github.com/huggingface/sentence-transformers/pull/4644)** — Fixed `NaN` / zero-division loss component logging in `BaseTrainer` when only scalar losses ran.
 - **[ModelCloud/GPTQModel#10478](https://github.com/ModelCloud/GPTQModel/pull/10478)** & **[#10396](https://github.com/ModelCloud/GPTQModel/pull/10396)** — Fixed monotonic NVFP4 E4M3 scale saturation for large finite inputs (`_nearest_grid_index`) and preserved integer dtypes in GAR quantization (`invert_perm`).
