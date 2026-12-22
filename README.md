@@ -39,6 +39,7 @@ AI/ML Research Engineer at **Ethara.AI** building production LLM post-training &
 
 ### Merged Open-Source Contributions
 
+- **[obss/sahi#1571](https://github.com/obss/sahi/pull/1571)** — Skipped empty clipped polygons and zero-area degenerate annotations in `Coco.get_coco_with_clipped_bboxes()`.
 - **[feast-dev/feast#7404](https://github.com/feast-dev/feast/pull/7404)** — Returned CLIP projection dimension and handled empty inputs cleanly in `MultiModalEmbedder`.
 - **[mlfoundations/open_clip#1322](https://github.com/mlfoundations/open_clip/pull/1322)** — Fixed per-sample `LogMelFrontend` `top_db` clamping and empty-waveform handling in `resample` and `AudioPreprocess`.
 - **[Neywa-Labs/mlx-audio#1344](https://github.com/Neywa-Labs/mlx-audio/pull/1344)** — Aligned `ISTFTCache` trimming/padding with `istft` and fixed `compute_deltas_kaldi` edge cases.
