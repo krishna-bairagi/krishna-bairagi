@@ -39,6 +39,7 @@ AI/ML Research Engineer at **Ethara.AI** building production LLM post-training &
 
 ### Merged Open-Source Contributions
 
+- **[feast-dev/feast#7404](https://github.com/feast-dev/feast/pull/7404)** — Returned CLIP projection dimension and handled empty inputs cleanly in `MultiModalEmbedder`.
 - **[mlfoundations/open_clip#1322](https://github.com/mlfoundations/open_clip/pull/1322)** — Fixed per-sample `LogMelFrontend` `top_db` clamping and empty-waveform handling in `resample` and `AudioPreprocess`.
 - **[Neywa-Labs/mlx-audio#1344](https://github.com/Neywa-Labs/mlx-audio/pull/1344)** — Aligned `ISTFTCache` trimming/padding with `istft` and fixed `compute_deltas_kaldi` edge cases.
 - **[mistralai/mistral-common#594](https://github.com/mistralai/mistral-common/pull/594)** — Fixed `seed`/`random_seed` handling and voice dict validation in `from_openai` audio transcription/chat requests.
