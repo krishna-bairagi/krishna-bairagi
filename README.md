@@ -39,6 +39,7 @@ AI/ML Research Engineer at **Ethara.AI** building production LLM post-training &
 
 ### Merged Open-Source Contributions
 
+- **[py-why/causal-learn#291](https://github.com/py-why/causal-learn/pull/291)** — Aligned node names in `mec_check`, fixed `BackgroundKnowledge` tier updates, and guarded non-extendable PDAGs in `pdag2dag`.
 - **[decoderesearch/SAELens#856](https://github.com/decoderesearch/SAELens/pull/856)** — Applied `reshape_fn_out` in `MatryoshkaBatchTopKTrainingSAE` (`_iterable_decode` & `calculate_matryoshka_aux_loss`) for `hook_z` parity.
 - **[obss/sahi#1571](https://github.com/obss/sahi/pull/1571)** — Skipped empty clipped polygons and zero-area degenerate annotations in `Coco.get_coco_with_clipped_bboxes()`.
 - **[feast-dev/feast#7404](https://github.com/feast-dev/feast/pull/7404)** — Returned CLIP projection dimension and handled empty inputs cleanly in `MultiModalEmbedder`.
