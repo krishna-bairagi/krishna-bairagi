@@ -39,6 +39,7 @@ AI/ML Research Engineer at **Ethara.AI** building production LLM post-training &
 
 ### Merged Open-Source Contributions
 
+- **[kornia/kornia#7090](https://github.com/kornia/kornia/pull/7090)** — Aligned batched `BrownConradyTransform` camera parameters across higher-rank `(B, H, W, 2)` and unbatched `(2,)` inputs (48 CPU + CUDA tests).
 - **[py-why/causal-learn#291](https://github.com/py-why/causal-learn/pull/291)** — Aligned node names in `mec_check`, fixed `BackgroundKnowledge` tier updates, and guarded non-extendable PDAGs in `pdag2dag`.
 - **[decoderesearch/SAELens#856](https://github.com/decoderesearch/SAELens/pull/856)** — Applied `reshape_fn_out` in `MatryoshkaBatchTopKTrainingSAE` (`_iterable_decode` & `calculate_matryoshka_aux_loss`) for `hook_z` parity.
 - **[obss/sahi#1571](https://github.com/obss/sahi/pull/1571)** — Skipped empty clipped polygons and zero-area degenerate annotations in `Coco.get_coco_with_clipped_bboxes()`.
@@ -56,5 +57,4 @@ AI/ML Research Engineer at **Ethara.AI** building production LLM post-training &
 - **[ludwig-ai/ludwig#4227](https://github.com/ludwig-ai/ludwig/pull/4227)** — Fixed gradient flow (`old_log_probs.detach()`), singleton-group `NaN` standard deviation, and the Schulman unbiased KL estimator in `grpo_loss` (`ludwig/modules/preference_loss.py`).
 - **[wenet-e2e/wenet#2843](https://github.com/wenet-e2e/wenet/pull/2843)** — Guarded `torch.randint` bounds in `add_optional_chunk_mask` (`wenet/utils/mask.py`) to prevent runtime crashes on short streaming ASR sequences.
 - **[embeddings-benchmark/mteb#6431](https://github.com/embeddings-benchmark/mteb/pull/6431)** — Handled `None` document titles cleanly in `_corpus_to_dict` and retrieval corpus dataloaders.
-- **[mergepay/mergepay-api#1302](https://github.com/mergepay/mergepay-api/pull/1302)** — Added admin group balance recalculation endpoint with Zod validation and audit logging.
-- **[StellaBridge/Bridge-Watch#1972](https://github.com/StellaBridge/Bridge-Watch/pull/1972)** & **[#1970](https://github.com/StellaBridge/Bridge-Watch/pull/1970)** — Added backend route test suites for `operatorCapacityMetrics.routes.ts` and `playbooks.routes.ts`.
+- **[mergepay/mergepay-api#1302](https://github.com/mergepay/mergepay-api/pull/1302)** & **[StellaBridge/Bridge-Watch#1972](https://github.com/StellaBridge/Bridge-Watch/pull/1972)**/**[#1970](https://github.com/StellaBridge/Bridge-Watch/pull/1970)** — Added admin group balance recalculation endpoint with Zod validation and backend route test suites.
