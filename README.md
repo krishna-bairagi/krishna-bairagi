@@ -36,6 +36,7 @@ AI/ML Research Engineer at **Ethara.AI** building production LLM post-training &
 > More projects & interactive demos: [Live Portfolio](https://krishna-bairagi-portfolio.vercel.app) · [All Repositories](https://github.com/krishna-bairagi?tab=repositories)
 
 ### Merged Open-Source Contributions
+- **[espnet/espnet#7228](https://github.com/espnet/espnet/pull/7228)** — Reconstructed dataclasses via `fields()` instead of `astuple()` in `to_device`, preserving `init=False`, `kw_only`, and custom `Tuple` subclass fields.
 - **[apache/superset#48669](https://github.com/apache/superset/pull/48669)** — Fixed `fDuration` in `superset-ui-core` so elapsed durations >= 24h no longer wrap modulo 24, preserving custom formats, escaped literals, and negative/fractional durations.
 - **[kornia/kornia#7090](https://github.com/kornia/kornia/pull/7090)** — Aligned batched `BrownConradyTransform` camera parameters across higher-rank `(B, H, W, 2)` and unbatched `(2,)` inputs (48 CPU + CUDA tests).
 - **[py-why/causal-learn#291](https://github.com/py-why/causal-learn/pull/291)** — Aligned node names in `mec_check`, fixed `BackgroundKnowledge` tier updates, and guarded non-extendable PDAGs in `pdag2dag`.
