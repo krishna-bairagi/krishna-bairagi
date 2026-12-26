@@ -36,6 +36,7 @@ AI/ML Research Engineer at **Ethara.AI** building production LLM post-training &
 > More projects & interactive demos: [Live Portfolio](https://krishna-bairagi-portfolio.vercel.app) · [All Repositories](https://github.com/krishna-bairagi?tab=repositories)
 
 ### Merged Open-Source Contributions
+- **[cheaper-inference/OmniRoute#24209](https://github.com/cheaper-inference/OmniRoute/pull/24209)** — Guarded `closeDbIfOpen()` with `getExistingDbInstance()` so non-DB teardowns never eagerly import `core.ts` and freeze `DATA_DIR`/`SQLITE_FILE` across tests.
 - **[espnet/espnet#7228](https://github.com/espnet/espnet/pull/7228)** — Reconstructed dataclasses via `fields()` instead of `astuple()` in `to_device`, preserving `init=False`, `kw_only`, and custom `Tuple` subclass fields.
 - **[apache/superset#48669](https://github.com/apache/superset/pull/48669)** — Fixed `fDuration` in `superset-ui-core` so elapsed durations >= 24h no longer wrap modulo 24, preserving custom formats, escaped literals, and negative/fractional durations.
 - **[kornia/kornia#7090](https://github.com/kornia/kornia/pull/7090)** — Aligned batched `BrownConradyTransform` camera parameters across higher-rank `(B, H, W, 2)` and unbatched `(2,)` inputs (48 CPU + CUDA tests).
