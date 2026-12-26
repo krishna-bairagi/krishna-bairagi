@@ -18,8 +18,6 @@ AI/ML Research Engineer at **Ethara.AI** building production LLM post-training &
 - **Real-Time Voice AI:** End-to-end streaming voice pipelines (`ASR → LLM → TTS`) with LiveKit, WebRTC, ElevenLabs, barge-in handling, and sub-second latency telemetry.
 - **Applied ML & MLOps:** Ensemble forecasting, RL-driven decision systems, computer vision pipelines, and streaming feature/drift monitoring.
 
----
-
 ### Featured Repositories
 
 | Repository | Focus | Highlights | Stack |
@@ -37,6 +35,7 @@ AI/ML Research Engineer at **Ethara.AI** building production LLM post-training &
 
 ### Merged Open-Source Contributions
 - **[cheaper-inference/OmniRoute#24209](https://github.com/cheaper-inference/OmniRoute/pull/24209)** — Guarded `closeDbIfOpen()` with `getExistingDbInstance()` so non-DB teardowns never eagerly import `core.ts` and freeze `DATA_DIR`/`SQLITE_FILE` across tests.
+- **[CherryHQ/cherry-studio#30324](https://github.com/CherryHQ/cherry-studio/pull/30324)** — Added `safeJsonText<T>()` SQLite column decoding and fail-closed `json_valid()` + embedded-NUL activation guards for malformed MCP server rows.
 - **[espnet/espnet#7228](https://github.com/espnet/espnet/pull/7228)** — Reconstructed dataclasses via `fields()` instead of `astuple()` in `to_device`, preserving `init=False`, `kw_only`, and custom `Tuple` subclass fields.
 - **[apache/superset#48669](https://github.com/apache/superset/pull/48669)** — Fixed `fDuration` in `superset-ui-core` so elapsed durations >= 24h no longer wrap modulo 24, preserving custom formats, escaped literals, and negative/fractional durations.
 - **[kornia/kornia#7090](https://github.com/kornia/kornia/pull/7090)** — Aligned batched `BrownConradyTransform` camera parameters across higher-rank `(B, H, W, 2)` and unbatched `(2,)` inputs (48 CPU + CUDA tests).
