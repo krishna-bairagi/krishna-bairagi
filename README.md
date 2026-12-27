@@ -34,6 +34,7 @@ AI/ML Research Engineer at **Ethara.AI** building production LLM post-training &
 > More projects & interactive demos: [Live Portfolio](https://krishna-bairagi-portfolio.vercel.app) · [All Repositories](https://github.com/krishna-bairagi?tab=repositories)
 
 ### Merged Open-Source Contributions
+- **[heygen-com/hyperframes#10974](https://github.com/heygen-com/hyperframes/pull/10974)** — Rebuilt repeated-selector handling in `upsertCssRule` on comment/string/`@media`-aware parsing so non-null edits target the last top-level rule and `null` removals clear all matches cleanly.
 - **[cheaper-inference/OmniRoute#24209](https://github.com/cheaper-inference/OmniRoute/pull/24209)** — Guarded `closeDbIfOpen()` with `getExistingDbInstance()` so non-DB teardowns never eagerly import `core.ts` and freeze `DATA_DIR`/`SQLITE_FILE` across tests.
 - **[CherryHQ/cherry-studio#30324](https://github.com/CherryHQ/cherry-studio/pull/30324)** — Added `safeJsonText<T>()` SQLite column decoding and fail-closed `json_valid()` + embedded-NUL activation guards for malformed MCP server rows.
 - **[espnet/espnet#7228](https://github.com/espnet/espnet/pull/7228)** — Reconstructed dataclasses via `fields()` instead of `astuple()` in `to_device`, preserving `init=False`, `kw_only`, and custom `Tuple` subclass fields.
