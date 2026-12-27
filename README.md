@@ -34,6 +34,7 @@ AI/ML Research Engineer at **Ethara.AI** building production LLM post-training &
 > More projects & interactive demos: [Live Portfolio](https://krishna-bairagi-portfolio.vercel.app) · [All Repositories](https://github.com/krishna-bairagi?tab=repositories)
 
 ### Merged Open-Source Contributions
+- **[LibreChat-AI/LibreChat#21590](https://github.com/LibreChat-AI/LibreChat/pull/21590)** — Replaced throwing getters on contextified jsdom globals (`caches`/`localStorage`) with data-property/spy mocks so Node `v26.9+` cannot swallow `SecurityError` assertions.
 - **[heygen-com/hyperframes#10974](https://github.com/heygen-com/hyperframes/pull/10974)** — Rebuilt repeated-selector handling in `upsertCssRule` on comment/string/`@media`-aware parsing so non-null edits target the last top-level rule and `null` removals clear all matches cleanly.
 - **[cheaper-inference/OmniRoute#24209](https://github.com/cheaper-inference/OmniRoute/pull/24209)** — Guarded `closeDbIfOpen()` with `getExistingDbInstance()` so non-DB teardowns never eagerly import `core.ts` and freeze `DATA_DIR`/`SQLITE_FILE` across tests.
 - **[CherryHQ/cherry-studio#30520](https://github.com/CherryHQ/cherry-studio/pull/30520)** & **[#30324](https://github.com/CherryHQ/cherry-studio/pull/30324)** — Added abort-safe CDN `404` retry in `downloadImageAsBase64` for generated images, plus `safeJsonText<T>()` SQLite decoding and fail-closed `json_valid()` + NUL activation guards for malformed MCP server rows.
@@ -56,5 +57,4 @@ AI/ML Research Engineer at **Ethara.AI** building production LLM post-training &
 - **[neuml/txtai#1966](https://github.com/neuml/txtai/pull/1966)** — Run workflow finalizers on early exit/errors and handle mapping and empty-task workflows cleanly.
 - **[QwenAudio/SenseVoice#380](https://github.com/QwenAudio/SenseVoice/pull/380)** — Fixed device placement and empty-input edge cases in `ctc_forced_align`.
 - **[ludwig-ai/ludwig#4227](https://github.com/ludwig-ai/ludwig/pull/4227)** — Fixed gradient flow (`old_log_probs.detach()`), singleton-group `NaN` standard deviation, and the Schulman unbiased KL estimator in `grpo_loss` (`ludwig/modules/preference_loss.py`).
-- **[wenet-e2e/wenet#2843](https://github.com/wenet-e2e/wenet/pull/2843)** — Guarded `torch.randint` bounds in `add_optional_chunk_mask` (`wenet/utils/mask.py`) to prevent runtime crashes on short streaming ASR sequences.
-- **[embeddings-benchmark/mteb#6431](https://github.com/embeddings-benchmark/mteb/pull/6431)** — Handled `None` document titles cleanly in `_corpus_to_dict` and retrieval corpus dataloaders.
+- **[wenet-e2e/wenet#2843](https://github.com/wenet-e2e/wenet/pull/2843)** & **[embeddings-benchmark/mteb#6431](https://github.com/embeddings-benchmark/mteb/pull/6431)** — Guarded `torch.randint` bounds in `add_optional_chunk_mask` on short streaming ASR chunks, and handled `None` document titles cleanly in `_corpus_to_dict`.
