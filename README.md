@@ -34,6 +34,7 @@ AI/ML Research Engineer at **Ethara.AI** building production LLM post-training &
 > More projects & interactive demos: [Live Portfolio](https://krishna-bairagi-portfolio.vercel.app) · [All Repositories](https://github.com/krishna-bairagi?tab=repositories)
 
 ### Merged Open-Source Contributions
+- **[coleam00/Archon#8480](https://github.com/coleam00/Archon/pull/8480)** & **[NanmiCoder/cc-haha#2282](https://github.com/NanmiCoder/cc-haha/pull/2282)** — Added `checkout_handoff.branch` forge merge observation & degraded-safe handoff launch-failure visibility in Archon, plus dual-stack IPv4/IPv6 loopback OAuth listening in `AuthCodeListener`.
 - **[rohitg00/agentmemory#2093](https://github.com/rohitg00/agentmemory/pull/2093)** — Normalized `nameIndexKey` with backward-compatible legacy owner reconciliation, rejected self-loop edges across extraction & persistence, and parsed body-form `<relationship>` XML.
 - **[LibreChat-AI/LibreChat#21590](https://github.com/LibreChat-AI/LibreChat/pull/21590)** — Replaced throwing getters on contextified jsdom globals (`caches`/`localStorage`) with data-property/spy mocks so Node `v26.9+` cannot swallow `SecurityError` assertions.
 - **[heygen-com/hyperframes#10974](https://github.com/heygen-com/hyperframes/pull/10974)** — Rebuilt repeated-selector handling in `upsertCssRule` on comment/string/`@media`-aware parsing so non-null edits target the last top-level rule and `null` removals clear all matches cleanly.
@@ -45,8 +46,7 @@ AI/ML Research Engineer at **Ethara.AI** building production LLM post-training &
 - **[kornia/kornia#7090](https://github.com/kornia/kornia/pull/7090)** — Aligned batched `BrownConradyTransform` camera parameters across higher-rank `(B, H, W, 2)` and unbatched `(2,)` inputs (48 CPU + CUDA tests).
 - **[py-why/causal-learn#291](https://github.com/py-why/causal-learn/pull/291)** — Aligned node names in `mec_check`, fixed `BackgroundKnowledge` tier updates, and guarded non-extendable PDAGs in `pdag2dag`.
 - **[decoderesearch/SAELens#856](https://github.com/decoderesearch/SAELens/pull/856)** — Applied `reshape_fn_out` in `MatryoshkaBatchTopKTrainingSAE` (`_iterable_decode` & `calculate_matryoshka_aux_loss`) for `hook_z` parity.
-- **[obss/sahi#1571](https://github.com/obss/sahi/pull/1571)** — Skipped empty clipped polygons and zero-area degenerate annotations in `Coco.get_coco_with_clipped_bboxes()`.
-- **[feast-dev/feast#7404](https://github.com/feast-dev/feast/pull/7404)** — Returned CLIP projection dimension and handled empty inputs cleanly in `MultiModalEmbedder`.
+- **[obss/sahi#1571](https://github.com/obss/sahi/pull/1571)** & **[feast-dev/feast#7404](https://github.com/feast-dev/feast/pull/7404)** — Skipped empty/degenerate clipped polygons in `Coco.get_coco_with_clipped_bboxes()`, and returned CLIP projection dimension with empty-input handling in `MultiModalEmbedder`.
 - **[mlfoundations/open_clip#1322](https://github.com/mlfoundations/open_clip/pull/1322)** — Fixed per-sample `LogMelFrontend` `top_db` clamping and empty-waveform handling in `resample` and `AudioPreprocess`.
 - **[Neywa-Labs/mlx-audio#1344](https://github.com/Neywa-Labs/mlx-audio/pull/1344)** — Aligned `ISTFTCache` trimming/padding with `istft` and fixed `compute_deltas_kaldi` edge cases.
 - **[mistralai/mistral-common#594](https://github.com/mistralai/mistral-common/pull/594)** — Fixed `seed`/`random_seed` handling and voice dict validation in `from_openai` audio transcription/chat requests.
